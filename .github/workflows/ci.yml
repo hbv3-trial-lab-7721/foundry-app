@@ -1,0 +1,11 @@
+name: ci
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  ci:
+    name: ci
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sleep 100; ls
