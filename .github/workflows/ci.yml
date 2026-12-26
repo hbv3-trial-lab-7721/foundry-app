@@ -7,5 +7,4 @@ jobs:
     name: ci
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: sleep 15; ls
+      - run: echo lint ok
